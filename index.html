@@ -153,7 +153,7 @@ h2 span:last-child{letter-spacing:0;text-transform:none;font-weight:500}
 .radR{background:none!important;border:0!important;border-top:2px solid var(--line)!important;border-radius:0!important;padding:18px 0 0!important;margin-top:8px}
 .radR h3{font-size:18px;color:var(--qc)}
 
-.mascot{position:fixed;left:20px;bottom:18px;z-index:30;display:flex;align-items:flex-end;gap:10px;pointer-events:none}
+.mascot{position:fixed;right:20px;bottom:18px;flex-direction:row-reverse;z-index:30;display:flex;align-items:flex-end;gap:10px;pointer-events:none}
 .catb{order:0;pointer-events:auto;width:64px;height:60px;padding:0;border:0;background:none;cursor:pointer;position:relative;flex-shrink:0}
 .catb svg{position:absolute;inset:0;width:100%;height:100%}
 .cr{display:none}.mascot.rest .cf{display:none}.mascot.rest .cr{display:block}
@@ -165,11 +165,11 @@ h2 span:last-child{letter-spacing:0;text-transform:none;font-weight:500}
 .zz i{font-style:normal;font-size:10px;margin-left:1px;position:relative;top:-6px}
 .mascot.rest .zz{display:block;animation:zfl 2.4s ease-in-out infinite}
 @keyframes zfl{0%,100%{opacity:.3;transform:translateY(0)}50%{opacity:1;transform:translateY(-4px)}}
-.bub{order:1;pointer-events:auto;cursor:pointer;max-width:320px;margin-bottom:34px;padding:12px 14px;background:var(--bg);border:1px solid var(--line);border-radius:12px 12px 12px 2px;font-size:14px;line-height:1.7;color:var(--text);box-shadow:0 6px 24px rgba(27,38,50,.12);opacity:0;transform:translateY(6px) scale(.96);transform-origin:left bottom;transition:opacity .35s,transform .35s;visibility:hidden}
+.bub{order:1;pointer-events:auto;cursor:pointer;max-width:320px;margin-bottom:34px;padding:12px 14px;background:var(--bg);border:1px solid var(--line);border-radius:12px 12px 2px 12px;font-size:14px;line-height:1.7;color:var(--text);box-shadow:0 6px 24px rgba(27,38,50,.12);opacity:0;transform:translateY(6px) scale(.96);transform-origin:right bottom;transition:opacity .35s,transform .35s;visibility:hidden}
 .bub mark{background:none;color:var(--ac);font-weight:600}
 .bub em{font-style:normal;color:var(--ac);font-weight:600}
 .mascot.talk .bub{opacity:1;transform:none;visibility:visible}
-@media (max-width:640px){.mascot{left:10px;bottom:10px}.catb{width:48px;height:45px}.bub{max-width:min(240px,calc(100vw - 80px));font-size:13px;margin-bottom:26px}}
+@media (max-width:640px){.mascot{right:10px;bottom:10px}.catb{width:48px;height:45px}.bub{max-width:min(240px,calc(100vw - 80px));font-size:13px;margin-bottom:26px}}
 @media (prefers-reduced-motion:reduce){.mascot.fight .ctail,.mascot.rest .zz{animation:none}.bub{transition:none}}
 .exptip{font-size:13px;color:var(--muted);margin:-14px 0 18px}
 
